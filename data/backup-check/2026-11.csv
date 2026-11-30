@@ -95,3 +95,4 @@ checked_at,state,session_file,wal_age,velero_age,image_replication,sas_expiry,st
 2026-11-29T13:18:56Z,stopped,ok,skip,skip,skip,ok,ok
 2026-11-29T21:43:59Z,stopped,ok,skip,skip,skip,ok,ok
 2026-11-30T03:24:26Z,stopped,ok,skip,skip,skip,ok,ok
+2026-11-30T15:20:00Z,stopped,ok,skip,skip,skip,ok,ok
