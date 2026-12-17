@@ -32,3 +32,4 @@ checked_at,state,session_file,wal_age,velero_age,image_replication,sas_expiry,st
 2026-12-17T05:45:54Z,stopped,ok,skip,skip,skip,fail,ok
 2026-12-17T12:55:52Z,stopped,ok,skip,skip,skip,fail,ok
 2026-12-17T18:24:22Z,stopped,ok,skip,skip,skip,fail,ok
+2026-12-17T22:47:29Z,stopped,ok,skip,skip,skip,fail,ok
